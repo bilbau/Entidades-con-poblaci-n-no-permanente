@@ -3,27 +3,88 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Listas</title>
+    <title>Entidades territoriales</title>
 
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
-            max-width: 1100px;
+            max-width: 1400px;
             margin: 40px auto;
             padding: 20px;
             background: #f5f5f5;
+            color: #222;
         }
 
-        h1, h2 {
+        h1 {
             text-align: center;
+            margin-bottom: 35px;
         }
 
-        img {
+        .mapas {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 24px;
+            align-items: start;
+        }
+
+        .mapa {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 18px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        h2 {
+            min-height: 48px;
+            margin: 0 0 15px;
+            text-align: center;
+            font-size: 1.2rem;
+        }
+
+        .mapa img {
             display: block;
             width: 100%;
-            height: auto;
-            margin: 20px auto 40px;
-            border-radius: 8px;
+            height: 300px;
+            object-fit: contain;
+            margin-bottom: 20px;
+        }
+
+        .enlace {
+            display: inline-block;
+            margin-top: auto;
+            padding: 11px 18px;
+            border-radius: 6px;
+            background: #2457a6;
+            color: #fff;
+            text-align: center;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .enlace:hover {
+            background: #193f7a;
+        }
+
+        @media (max-width: 800px) {
+            .mapas {
+                grid-template-columns: 1fr;
+            }
+
+            h2 {
+                min-height: 0;
+            }
+
+            .mapa img {
+                height: auto;
+                max-height: 420px;
+            }
         }
     </style>
 </head>
@@ -32,14 +93,25 @@
 
     <h1>Entidades territoriales</h1>
 
-    <h2>Estados soberanos</h2>
-    <img src="Estados%20soberanos.png" alt="Mapa de estados soberanos">
+    <main class="mapas">
+        <section class="mapa">
+            <h2>Estados soberanos</h2>
+            <img src="Estados%20soberanos.png" alt="Mapa de estados soberanos">
+            <a class="enlace" href="https://www.jetpunk.com/user-quizzes/2028039/estados-soberanos-blanco-ducus" target="_blank" rel="noopener noreferrer">Practicar en JetPunk</a>
+        </section>
 
-    <h2>Países no soberanos</h2>
-    <img src="Paises%20no%20soberanos.png" alt="Mapa de países no soberanos">
+        <section class="mapa">
+            <h2>Países no soberanos</h2>
+            <img src="Paises%20no%20soberanos.png" alt="Mapa de países no soberanos">
+            <a class="enlace" href="https://www.jetpunk.com/user-quizzes/2028039/paises-no-soberanos-40-a-ciegas-ducus" target="_blank" rel="noopener noreferrer">Practicar en JetPunk</a>
+        </section>
 
-    <h2>Entidades sin población permanente</h2>
-    <img src="Entidades_sin_poblacion_permanente.png" alt="Mapa de entidades sin población permanente">
+        <section class="mapa">
+            <h2>Entidades sin población permanente</h2>
+            <img src="Entidades_sin_poblacion_permanente.png" alt="Mapa de entidades sin población permanente">
+            <a class="enlace" href="https://www.jetpunk.com/user-quizzes/2028039/entidades-sin-poblacion-permanente-18-a-ciegas-ducus" target="_blank" rel="noopener noreferrer">Practicar en JetPunk</a>
+        </section>
+    </main>
 
 </body>
 </html>
